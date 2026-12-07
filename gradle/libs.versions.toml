@@ -3,7 +3,7 @@
 annotations = "26.1.0"
 
 # plugins
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 changelog = "2.5.0"
 intellijPlatform = "2.20.1"
 qodana = "0.1.13"
